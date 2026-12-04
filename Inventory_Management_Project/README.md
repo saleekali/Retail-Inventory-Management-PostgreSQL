@@ -1,44 +1,94 @@
-INVENTORY MANAGEMENT SYSTEM
-Database Project Documentation
+# Retail Inventory Management System – PostgreSQL
 
-1. PROJECT OVERVIEW
-This project implements an Inventory Management System using PostgreSQL. It manages products, categories, suppliers, employees, store branches, warehouses, purchase orders, and sales transactions.
+## 1. Project Overview
 
-2. DATABASE
-Database Management System: PostgreSQL
-Database Name: inventory_management
+This project implements a Retail Inventory Management System using PostgreSQL. It manages products, categories, suppliers, employees, store branches, warehouses, purchase orders, and sales transactions.
 
-3. DATABASE OBJECTS
-The project includes tables for inventory, products, categories, employees, suppliers, warehouses, store branches, purchase orders, and sales transactions.
+The project demonstrates relational database design, data integrity, inventory tracking, sales management, and SQL-based inventory analysis.
 
-4. DATABASE FEATURES
-- Table definitions and relationships
+## 2. Database Information
+
+| Detail | Description |
+|---|---|
+| Database Management System | PostgreSQL |
+| Database Name | `inventory_management` |
+| Project Type | Database Management System |
+
+## 3. Database Components
+
+The database includes tables for:
+
+- Products
+- Categories
+- Suppliers
+- Employees
+- Store Branches
+- Warehouses
+- Inventory
+- Purchase Orders
+- Sales Transactions
+
+## 4. Key Features
+
+- Table definitions and relational database structure
 - Primary keys and foreign key constraints
 - Data validation constraints
 - SQL queries for inventory analysis
 - Database views
-- Trigger and function for updating inventory after sales
+- Triggers and functions for automatic inventory updates after sales
 
-5. INVENTORY MANAGEMENT
-Product records include product names, prices, quantities, categories, units, and reorder levels.
+## 5. Inventory Management
 
-6. SALES MANAGEMENT
-Sales transactions record the branch, employee, date, products sold, quantities, and unit prices. A trigger updates stock when sales transaction lines are inserted.
+Product records include:
 
-7. BACKUP AND RESTORE
-A database backup file named inventory_management.backup has been created.
-The SQL file inventory_management.sql is also included.
+- Product names
+- Prices
+- Quantities
+- Categories
+- Units
+- Reorder levels
 
-8. PROJECT FILES
-01_table_definitions
-02_constraints
-03_triggers_functions
-04_views
-05_analysis_queries
-06_data_validation
-inventory_management.sql
-inventory_management.backup
-README.txt
+## 6. Sales Management
 
-9. CONCLUSION
-This project demonstrates the use of PostgreSQL to organize inventory records, manage sales transactions, maintain stock quantities, and perform inventory analysis.
+Sales transactions record the store branch, employee, transaction date, products sold, quantities, and unit prices.
+
+A database trigger updates inventory quantities when sales transaction lines are inserted.
+
+## 7. Backup and Restore
+
+The project includes:
+
+- `inventory_management.backup` – PostgreSQL database backup
+- `inventory_management.sql` – SQL project file
+
+These files support database backup and restoration.
+
+## 8. Project Structure
+
+```text
+Retail-Inventory-Management-PostgreSQL/
+│
+└── Inventory_Management_Project/
+    ├── 01_SQL_Files/
+    │   └── inventory_management.sql
+    │
+    ├── 02_Screenshots/
+    │
+    ├── 03_Documentation/
+    │   └── INVENTORY_MANAGEMENT_DOCUMENTATION.docx
+    │
+    ├── query.sql
+    └── README.md
+```
+
+## 9. Technologies Used
+
+- PostgreSQL
+- SQL
+- Relational Database Management
+- Database Triggers and Functions
+- Database Views
+
+## 10. Conclusion
+
+This project demonstrates how PostgreSQL can be used to organize inventory records, manage sales transactions, maintain stock quantities, and perform inventory analysis through SQL queries.
